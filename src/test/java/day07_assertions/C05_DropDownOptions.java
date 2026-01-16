@@ -49,7 +49,7 @@ public class C05_DropDownOptions {
 
     List<WebElement> opsiyonList= select.getOptions();
     int actualoptionSayisi=opsiyonList.size();
-    int epectedOptionsayisi=28;
-    Assert.assertEquals(actualoptionSayisi, epectedOptionsayisi);
+    int expectedOptionsayisi=28;
+    Assert.assertEquals(actualoptionSayisi, expectedOptionsayisi);
     }
 }
